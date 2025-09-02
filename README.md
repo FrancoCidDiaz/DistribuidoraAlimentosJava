@@ -161,3 +161,24 @@ Criterios de Aceptación:
 
 Supuesto: Usuario ingresa texto en campo numérico → sistema muestra error
 
+
+Instalación y Ejecución
+bash
+# Compilar el programa
+javac DistribuidoraAlimentos.java
+
+# Ejecutar el programa
+java DistribuidoraAlimentos
+📝 Notas Técnicas
+Desarrollado en Java 8 o superior
+
+Utiliza Scanner para entrada de datos
+
+Implementa validación básica de entradas
+
+Sigue patrones de programación estructurada
+
+🔄 Flujo del Programa
+Captura datos personales → 2. Registra información del vehículo → 3. Calcula costo de despacho → 4. Muestra resultados finales
+
+
